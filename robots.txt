@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waitforendstories.github.io/sitemap.xml

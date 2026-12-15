@@ -1,0 +1,89 @@
+{
+  "site": "Wait For End",
+  "base": "https://waitforendstories.github.io",
+  "categories": [
+    {
+      "slug": "revenge",
+      "name": "Revenge",
+      "description": "Betrayed wives, cheating husbands and the payback they never saw coming."
+    },
+    {
+      "slug": "romantic",
+      "name": "Romantic",
+      "description": "Love stories, second chances and hearts that refuse to give up."
+    },
+    {
+      "slug": "betrayal",
+      "name": "Betrayal",
+      "description": "Best friends, secret affairs and the moment the truth comes out."
+    },
+    {
+      "slug": "secrets",
+      "name": "Secrets",
+      "description": "Hidden pasts, secret families and lies buried for years."
+    },
+    {
+      "slug": "emotional",
+      "name": "Emotional",
+      "description": "Stories that make you cry, heal and believe in yourself again."
+    },
+    {
+      "slug": "family-drama",
+      "name": "Family Drama",
+      "description": "Mothers, daughters, in-laws and the fights inside every home."
+    }
+  ],
+  "dramas": [
+    {
+      "slug": "my-best-friend-stole-my-husband",
+      "title": "My Best Friend Stole My Husband",
+      "categories": [
+        "revenge",
+        "betrayal"
+      ],
+      "poster": "assets/poster.jpg",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "His Ring Was in Her Best Friend's Purse",
+          "duration": "1:06",
+          "description": "Sarah finds her husband Ryan's wedding ring inside her best friend Jessica's purse at their anniversary party.",
+          "video": "assets/videos/episode-1.mp4",
+          "thumb": "assets/episode-1-thumb.jpg"
+        },
+        {
+          "n": 2,
+          "title": "She Was With Him on My Wedding Night",
+          "duration": "0:55",
+          "description": "Jessica reveals she was with Ryan on Sarah's wedding night, and Sarah starts planning her revenge.",
+          "video": "assets/videos/episode-2.mp4",
+          "thumb": "assets/episode-2-thumb.jpg"
+        },
+        {
+          "n": 3,
+          "title": "Her Husband Knew for a Whole Year",
+          "duration": "0:56",
+          "description": "Jessica's husband David knew about the affair for a year, but Jessica has one last trick.",
+          "video": "assets/videos/episode-3.mp4",
+          "thumb": "assets/episode-3-thumb.jpg"
+        },
+        {
+          "n": 4,
+          "title": "It Was All a Trap",
+          "duration": "1:02",
+          "description": "Sarah's trap closes: the account was empty, the proof is recorded and the police arrive.",
+          "video": "assets/videos/episode-4.mp4",
+          "thumb": "assets/episode-4-thumb.jpg"
+        },
+        {
+          "n": 5,
+          "title": "She Won Everything (Final)",
+          "duration": "0:57",
+          "description": "The final episode. Jessica faces the court, Ryan loses everything and Sarah finally walks free.",
+          "video": "assets/videos/episode-5.mp4",
+          "thumb": "assets/episode-5-thumb.jpg"
+        }
+      ]
+    }
+  ]
+}
