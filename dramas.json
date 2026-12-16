@@ -84,6 +84,25 @@
           "thumb": "assets/episode-5-thumb.jpg"
         }
       ]
+    },
+    {
+      "slug": "my-mother-in-law-destroyed-my-wedding",
+      "title": "My Mother-in-Law Destroyed My Wedding",
+      "categories": [
+        "family-drama",
+        "betrayal"
+      ],
+      "poster": "assets/mil-poster.jpg",
+      "episodes": [
+        {
+          "n": 1,
+          "title": "She Threw My Wedding Dress in the Trash",
+          "duration": "1:25",
+          "description": "Victoria throws Emma's wedding dress in the trash the night before the wedding. Emma finds a secret that could destroy her.",
+          "video": "assets/videos/mil-episode-1.mp4",
+          "thumb": "assets/mil-episode-1-thumb.jpg"
+        }
+      ]
     }
   ]
 }
