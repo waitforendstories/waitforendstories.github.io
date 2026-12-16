@@ -101,6 +101,14 @@
           "description": "Victoria throws Emma's wedding dress in the trash the night before the wedding. Emma finds a secret that could destroy her.",
           "video": "assets/videos/mil-episode-1.mp4",
           "thumb": "assets/mil-episode-1-thumb.jpg"
+        },
+        {
+          "n": 2,
+          "title": "She Stole Everything From Her Own Son",
+          "duration": "1:36",
+          "description": "Emma finds Ethan's father's letter in Victoria's drawer. Everything belonged to Ethan, and Victoria has been stealing from her own son for ten years. Then Victoria hands Emma divorce papers, not knowing Emma is recording.",
+          "video": "assets/videos/mil-episode-2.mp4",
+          "thumb": "assets/mil-episode-2-thumb.jpg"
         }
       ]
     }
